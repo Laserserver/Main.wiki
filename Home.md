@@ -1,12 +1,8 @@
 Welcome to the Main wiki!
-# 1 Курс
-,f
-## 1 Семестр
+# [1 Семестр](https://github.com/)
 фыв
-## 2 Семестр
+# [2 Семестр](https://github.com/)
 
-# 2 Курс
-
-## 3 Семестр
+# [3 Семестр](https://github.com/)
 фыв
-## 4 Семестр
+# [4 Семестр](https://github.com/)
